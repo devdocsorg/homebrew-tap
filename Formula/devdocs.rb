@@ -5,20 +5,20 @@
 class Devdocs < Formula
   desc "DevDocs CLI — local agent runtime and management tool for the DevDocs platform"
   homepage "https://v2.devdocs.ai"
-  version "0.4.446"
+  version "0.4.448"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/devdocsorg/multica/releases/download/v0.4.446/devdocs-cli-0.4.446-darwin-amd64.tar.gz"
-      sha256 "04a1fe92f5af676f70329588d7334ded863e2a4f0e89e0605648d7340c254399"
+      url "https://github.com/devdocsorg/multica/releases/download/v0.4.448/devdocs-cli-0.4.448-darwin-amd64.tar.gz"
+      sha256 "16d97456adbb9f8fab9bb8cc9e58798caceeeb5119dc11c1120728fc17adfdf1"
 
       define_method(:install) do
         bin.install "devdocs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/devdocsorg/multica/releases/download/v0.4.446/devdocs-cli-0.4.446-darwin-arm64.tar.gz"
-      sha256 "7b9534709fc354e62f2205f3648136ff12d2d4ad4f5350e918c02a41fac0739f"
+      url "https://github.com/devdocsorg/multica/releases/download/v0.4.448/devdocs-cli-0.4.448-darwin-arm64.tar.gz"
+      sha256 "02d24a7bf2761630b526a536c76921664604ae9be1c56d8b935244c6bbbae681"
 
       define_method(:install) do
         bin.install "devdocs"
@@ -28,15 +28,15 @@ class Devdocs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devdocsorg/multica/releases/download/v0.4.446/devdocs-cli-0.4.446-linux-amd64.tar.gz"
-      sha256 "1e950c8c51de38fcfdb7a6d4d675a0559ea087bb0b75ef76a3696e26a0333680"
+      url "https://github.com/devdocsorg/multica/releases/download/v0.4.448/devdocs-cli-0.4.448-linux-amd64.tar.gz"
+      sha256 "9b7e2483f390bd1101ff7fa78113d510ad1f63375598bd3bf8c4c3dae847f803"
       define_method(:install) do
         bin.install "devdocs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devdocsorg/multica/releases/download/v0.4.446/devdocs-cli-0.4.446-linux-arm64.tar.gz"
-      sha256 "9d659068e459c038cf486df69bfdc0096321239dc86dab277594dec782f5407b"
+      url "https://github.com/devdocsorg/multica/releases/download/v0.4.448/devdocs-cli-0.4.448-linux-arm64.tar.gz"
+      sha256 "89bc1f4c3c37f16b0ad5fc6d794c9b3ac66ff4848c8d30fd9ac0103c1a88e89d"
       define_method(:install) do
         bin.install "devdocs"
       end
